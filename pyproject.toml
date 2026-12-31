@@ -1,0 +1,11 @@
+[project]
+name = "followup-tracker"
+version = "1.0.0"
+description = "Follow-up visit tracker for small field teams (SQLite, standard library only)"
+requires-python = ">=3.9"
+
+[project.scripts]
+followup = "followup.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
